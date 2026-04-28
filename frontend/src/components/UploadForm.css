@@ -1,0 +1,95 @@
+/* ============================================================
+   UploadForm.css — Cloud Dark Theme
+   ============================================================ */
+
+.upload-form {
+  margin-bottom: 1.5rem;
+}
+
+.upload-form__dropzone {
+  border: 2px dashed rgba(79,142,247,0.3);
+  border-radius: 18px;
+  background: rgba(17,24,39,0.7);
+  backdrop-filter: blur(12px);
+  padding: 3rem 2rem;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.upload-form__dropzone::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at center, rgba(79,142,247,0.06) 0%, transparent 70%);
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+
+.upload-form__dropzone:hover {
+  border-color: rgba(79,142,247,0.65);
+  background: rgba(17,24,39,0.9);
+  box-shadow: 0 0 40px rgba(79,142,247,0.12), inset 0 0 30px rgba(79,142,247,0.04);
+  transform: translateY(-2px);
+}
+
+.upload-form__dropzone:hover::before { opacity: 1; }
+
+.upload-form__input {
+  display: none;
+}
+
+.upload-form__prompt {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.6rem;
+  position: relative;
+  z-index: 1;
+}
+
+.upload-form__prompt-icon {
+  font-size: 3rem;
+  animation: iconBounce 2.5s ease-in-out infinite;
+  filter: drop-shadow(0 0 16px rgba(79,142,247,0.4));
+}
+
+@keyframes iconBounce {
+  0%,100% { transform: translateY(0); }
+  50%      { transform: translateY(-8px); }
+}
+
+.upload-form__prompt-text {
+  font-family: 'Outfit', sans-serif;
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #f0f6ff;
+  letter-spacing: -0.01em;
+}
+
+.upload-form__prompt-hint {
+  font-size: 0.84rem;
+  color: #8ea8cc;
+  font-weight: 400;
+}
+
+/* Spinner */
+.upload-form__spinner {
+  width: 44px;
+  height: 44px;
+  border: 3px solid rgba(79,142,247,0.2);
+  border-top-color: #4f8ef7;
+  border-right-color: #7c5cfc;
+  border-radius: 50%;
+  animation: spin 0.75s linear infinite;
+  box-shadow: 0 0 20px rgba(79,142,247,0.2);
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.mt-3 { margin-top: 0.75rem; }

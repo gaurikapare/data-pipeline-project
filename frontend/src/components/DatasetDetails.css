@@ -1,0 +1,128 @@
+.dataset-details-card {
+  margin-top: 1.25rem;
+  background: rgba(15, 23, 42, 0.6) !important;
+  border-color: rgba(79, 142, 247, 0.15) !important;
+}
+
+.details-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.details-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.details-label {
+  font-size: 0.72rem;
+  color: #64748b;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-weight: 600;
+}
+
+.details-value {
+  font-size: 1rem;
+  color: #f1f5f9;
+  font-weight: 700;
+  font-family: 'Outfit', sans-serif;
+}
+
+.status-tag {
+  color: #22d3a5;
+  font-size: 0.85rem;
+}
+
+/* Platform Health */
+.platform-health {
+  background: rgba(30, 41, 59, 0.5);
+  padding: 1rem;
+  border-radius: 10px;
+  border: 1px solid rgba(79, 142, 247, 0.1);
+  margin-bottom: 1.2rem;
+}
+
+.health-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.5rem;
+}
+
+.health-title {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #94a3b8;
+}
+
+.health-dot {
+  width: 8px;
+  height: 8px;
+  background: #22d3a5;
+  border-radius: 50%;
+  box-shadow: 0 0 8px #22d3a5;
+  animation: pulseHealth 2s infinite;
+}
+
+@keyframes pulseHealth {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.5; transform: scale(0.8); }
+}
+
+.health-bar-container {
+  height: 6px;
+  background: rgba(255,255,255,0.05);
+  border-radius: 3px;
+  overflow: hidden;
+  margin-bottom: 0.4rem;
+}
+
+.health-bar-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #4f8ef7, #22d3a5);
+  border-radius: 3px;
+}
+
+.health-sub {
+  font-size: 0.68rem;
+  color: #64748b;
+  font-family: 'Inter', sans-serif;
+}
+
+/* Quick Actions Tips */
+.quick-actions {
+  border-top: 1px solid rgba(255,255,255,0.05);
+  padding-top: 1rem;
+}
+
+.action-title {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #4f8ef7;
+  margin-bottom: 0.6rem;
+}
+
+.tips-list {
+  margin: 0;
+  padding-left: 1.1rem;
+  list-style: none;
+}
+
+.tips-list li {
+  font-size: 0.78rem;
+  color: #94a3b8;
+  margin-bottom: 0.4rem;
+  position: relative;
+}
+
+.tips-list li::before {
+  content: "•";
+  color: #4f8ef7;
+  font-weight: 800;
+  position: absolute;
+  left: -0.8rem;
+}

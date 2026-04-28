@@ -1,0 +1,98 @@
+/* ============================================================
+   index.css - Project of Cloud | Premium Dark Theme
+   ============================================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Outfit:wght@400;600;700;800&display=swap');
+
+:root {
+  /* Cloud Dark Palette */
+  --color-bg-primary:    #080c1a;
+  --color-bg-secondary:  #0d1224;
+  --color-bg-card:       #111827;
+  --color-bg-card-hover: #161e30;
+  --color-border:        rgba(99, 155, 255, 0.12);
+  --color-border-glow:   rgba(99, 155, 255, 0.35);
+
+  /* Text */
+  --color-text-primary:   #f0f6ff;
+  --color-text-secondary: #8ea8cc;
+  --color-text-muted:     #4a6080;
+
+  /* Cloud Accents */
+  --color-accent-primary:   #4f8ef7;
+  --color-accent-secondary: #7c5cfc;
+  --color-accent-cyan:      #38d9f5;
+  --color-accent-glow:      rgba(79, 142, 247, 0.25);
+
+  /* Semantic */
+  --color-success: #22d3a5;
+  --color-error:   #f87171;
+  --color-warning: #fbbf24;
+
+  /* Spacing */
+  --space-xs:  0.25rem;
+  --space-sm:  0.5rem;
+  --space-md:  1rem;
+  --space-lg:  1.5rem;
+  --space-xl:  2rem;
+  --space-2xl: 3rem;
+  --space-3xl: 4rem;
+
+  /* Radii */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+
+  /* Shadows */
+  --shadow-sm:   0 1px 3px rgba(0,0,0,0.4);
+  --shadow-md:   0 4px 16px rgba(0,0,0,0.5);
+  --shadow-lg:   0 10px 40px rgba(0,0,0,0.6);
+  --shadow-glow: 0 0 30px rgba(79,142,247,0.2);
+
+  /* Transitions */
+  --transition-fast:   0.15s cubic-bezier(0.4,0,0.2,1);
+  --transition-normal: 0.3s cubic-bezier(0.4,0,0.2,1);
+  --transition-slow:   0.5s cubic-bezier(0.4,0,0.2,1);
+}
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+  background-color: var(--color-bg-primary);
+  color: var(--color-text-primary);
+  line-height: 1.6;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: var(--color-bg-secondary); }
+::-webkit-scrollbar-thumb {
+  background: rgba(79,142,247,0.3);
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover { background: var(--color-accent-primary); }
+
+h1,h2,h3,h4,h5,h6 {
+  font-family: 'Outfit', sans-serif;
+  color: var(--color-text-primary);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+a { color: var(--color-accent-primary); text-decoration: none; }
+a:hover { text-decoration: underline; }

@@ -1,0 +1,86 @@
+/* ============================================================
+   ResultCard.css - Result Card Component Styles
+   ============================================================ */
+
+.result-card {
+  background: var(--gradient-card);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  transition: all var(--transition-normal);
+  backdrop-filter: blur(10px);
+}
+
+.result-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(108, 92, 231, 0.3);
+  box-shadow: var(--shadow-glow);
+}
+
+/* ------- Card Header ------- */
+.result-card__header {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  padding: var(--space-lg);
+  background: rgba(108, 92, 231, 0.08);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.result-card__header-icon {
+  font-size: 1.2rem;
+}
+
+.result-card__title {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--color-accent-secondary);
+  letter-spacing: -0.01em;
+}
+
+/* ------- Stats Grid ------- */
+.result-card__stats {
+  padding: var(--space-md) var(--space-lg);
+}
+
+.result-card__stat-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--space-sm) 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.03);
+  transition: background var(--transition-fast);
+}
+
+.result-card__stat-row:last-child {
+  border-bottom: none;
+}
+
+.result-card__stat-row:hover {
+  background: rgba(255, 255, 255, 0.02);
+  margin: 0 calc(-1 * var(--space-lg));
+  padding-left: var(--space-lg);
+  padding-right: var(--space-lg);
+}
+
+.result-card__stat-label {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  font-size: 0.82rem;
+  color: var(--color-text-secondary);
+  font-weight: 500;
+}
+
+.result-card__stat-icon {
+  font-size: 0.9rem;
+  width: 20px;
+  text-align: center;
+}
+
+.result-card__stat-value {
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--color-text-primary);
+  font-variant-numeric: tabular-nums;
+}

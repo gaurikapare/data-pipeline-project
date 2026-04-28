@@ -1,0 +1,178 @@
+/* ============================================================
+   CleaningSteps.css — Cloud Dark Theme
+   ============================================================ */
+
+.cleaning-card { height: 100%; }
+
+.cleaning-empty {
+  font-size: 0.9rem;
+  color: #22d3a5;
+  text-align: center;
+  padding: 1rem 0;
+}
+
+.cleaning-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  margin-bottom: 1.5rem;
+  max-height: 320px;
+  overflow-y: auto;
+  padding-right: 4px;
+}
+
+.cleaning-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+  padding: 0.6rem 0.75rem;
+  background: rgba(79,142,247,0.05);
+  border: 1px solid rgba(79,142,247,0.08);
+  border-radius: 8px;
+  transition: background 0.2s, border-color 0.2s;
+}
+
+.cleaning-item:hover {
+  background: rgba(79,142,247,0.1);
+  border-color: rgba(79,142,247,0.2);
+}
+
+.cleaning-item__dot {
+  flex-shrink: 0;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #4f8ef7, #7c5cfc);
+  margin-top: 5px;
+  box-shadow: 0 0 6px rgba(79,142,247,0.5);
+}
+
+.cleaning-item__text {
+  font-size: 0.83rem;
+  color: #c4d9f0;
+  line-height: 1.55;
+}
+
+/* Missing Values Table */
+.cleaning-missing { margin-top: 0.5rem; }
+
+.cleaning-missing__title {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: #8ea8cc;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  margin-bottom: 0.65rem;
+}
+
+.cleaning-missing__table { display: flex; flex-direction: column; gap: 3px; }
+
+.cleaning-missing__row {
+  display: grid;
+  grid-template-columns: 1fr 60px 60px;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.45rem 0.6rem;
+  border-radius: 7px;
+  font-size: 0.82rem;
+  background: rgba(8,12,26,0.5);
+}
+
+.cleaning-missing__row--header {
+  color: #4a6080;
+  font-weight: 600;
+  font-size: 0.75rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  background: transparent;
+}
+
+.cleaning-missing__col {
+  color: #c4d9f0;
+  font-weight: 500;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.cleaning-missing__val {
+  text-align: center;
+  font-weight: 700;
+  border-radius: 5px;
+  padding: 2px 6px;
+}
+
+.cleaning-missing__val--bad {
+  color: #f87171;
+  background: rgba(248,113,113,0.1);
+}
+
+.cleaning-missing__val--good {
+  color: #22d3a5;
+  background: rgba(34,211,165,0.1);
+}
+
+/* ── Quality Score Section ── */
+.quality-section {
+  margin-top: 1.25rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid rgba(79,142,247,0.1);
+}
+
+.quality-ring-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.4rem;
+  margin-bottom: 1.25rem;
+}
+
+.quality-ring-label {
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+/* Progress Bars */
+.quality-bars {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.quality-bar-row {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.quality-bar-label {
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: #8ea8cc;
+  width: 90px;
+  flex-shrink: 0;
+  letter-spacing: 0.02em;
+}
+
+.quality-bar-track {
+  flex: 1;
+  height: 6px;
+  background: rgba(79,142,247,0.1);
+  border-radius: 9999px;
+  overflow: hidden;
+}
+
+.quality-bar-fill {
+  height: 100%;
+  border-radius: 9999px;
+  transition: width 1.2s cubic-bezier(0.4,0,0.2,1);
+  max-width: 100%;
+}
+
+.quality-bar-fill--cyan   { background: linear-gradient(90deg, #38d9f5, #4f8ef7); box-shadow: 0 0 8px rgba(56,217,245,0.4); }
+.quality-bar-fill--purple { background: linear-gradient(90deg, #7c5cfc, #4f8ef7); box-shadow: 0 0 8px rgba(124,92,252,0.4); }
+.quality-bar-fill--green  { background: linear-gradient(90deg, #22d3a5, #4f8ef7); box-shadow: 0 0 8px rgba(34,211,165,0.4); }
+
